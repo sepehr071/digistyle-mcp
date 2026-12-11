@@ -226,7 +226,7 @@ async def ds_search(
 
     Give a query, a category, a brand, or a mix. Prices are in Toman; `was` and `discount_percent` appear only on
     discounted products. Call ds_product with an id for sizes in stock per color; ds_filters lists the sizes, colors
-    and brands a category offers.
+    and brands a category offers. Price sorts follow the storefront's variant prices, which can differ from card prices.
     """
     query = (query or "").strip() or None
     if not (query or category or brand):
